@@ -1,0 +1,7 @@
+# Dépendances pour exécuter les notebooks de révision
+numpy
+matplotlib
+sympy
+scipy
+ipywidgets
+jupyter

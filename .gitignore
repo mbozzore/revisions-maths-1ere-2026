@@ -1,0 +1,14 @@
+# Environnement de test (ne pas committer)
+.venv/
+venv/
+
+# Caches Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Sorties exécutées temporaires
+*.nbconvert.ipynb
+
+# macOS
+.DS_Store
